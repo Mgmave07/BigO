@@ -36,6 +36,7 @@
             this.seleccionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.insercionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.mergeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.quickToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -72,7 +73,8 @@
             this.burbujaToolStripMenuItem,
             this.seleccionToolStripMenuItem,
             this.insercionToolStripMenuItem,
-            this.mergeToolStripMenuItem});
+            this.mergeToolStripMenuItem,
+            this.quickToolStripMenuItem});
             this.bigOToolStripMenuItem.Name = "bigOToolStripMenuItem";
             this.bigOToolStripMenuItem.Size = new System.Drawing.Size(60, 24);
             this.bigOToolStripMenuItem.Text = "Big O";
@@ -105,6 +107,13 @@
             this.mergeToolStripMenuItem.Text = "Merge";
             this.mergeToolStripMenuItem.Click += new System.EventHandler(this.mergeToolStripMenuItem_Click);
             // 
+            // quickToolStripMenuItem
+            // 
+            this.quickToolStripMenuItem.Name = "quickToolStripMenuItem";
+            this.quickToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.quickToolStripMenuItem.Text = "Quick";
+            this.quickToolStripMenuItem.Click += new System.EventHandler(this.quickToolStripMenuItem_Click);
+            // 
             // FrmPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -131,5 +140,6 @@
         private System.Windows.Forms.ToolStripMenuItem seleccionToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem insercionToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem mergeToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem quickToolStripMenuItem;
     }
 }

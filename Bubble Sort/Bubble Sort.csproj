@@ -72,6 +72,12 @@
     <Compile Include="Vista\FrmInsercion.Designer.cs">
       <DependentUpon>FrmInsercion.cs</DependentUpon>
     </Compile>
+    <Compile Include="Vista\FrmQuick.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Vista\FrmQuick.Designer.cs">
+      <DependentUpon>FrmQuick.cs</DependentUpon>
+    </Compile>
     <Compile Include="Vista\FrmSelection.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -98,6 +104,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Vista\FrmInsercion.resx">
       <DependentUpon>FrmInsercion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vista\FrmQuick.resx">
+      <DependentUpon>FrmQuick.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Vista\FrmSelection.resx">
       <DependentUpon>FrmSelection.cs</DependentUpon>

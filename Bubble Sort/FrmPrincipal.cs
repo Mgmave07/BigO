@@ -42,5 +42,10 @@ namespace Bubble_Sort
         {
             new FrmFusion().ShowDialog();
         }
+
+        private void quickToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new FrmQuick().ShowDialog();
+        }
     }
 }
