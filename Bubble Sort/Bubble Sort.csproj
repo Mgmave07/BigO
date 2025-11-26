@@ -60,6 +60,12 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Vista\FrmInsercion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Vista\FrmInsercion.Designer.cs">
+      <DependentUpon>FrmInsercion.cs</DependentUpon>
+    </Compile>
     <Compile Include="Vista\FrmSelection.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -81,6 +87,9 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Vista\FrmInsercion.resx">
+      <DependentUpon>FrmInsercion.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Vista\FrmSelection.resx">
       <DependentUpon>FrmSelection.cs</DependentUpon>
     </EmbeddedResource>

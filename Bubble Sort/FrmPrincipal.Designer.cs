@@ -34,6 +34,7 @@
             this.bigOToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.burbujaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.seleccionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.insercionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -60,7 +61,7 @@
             // salirToolStripMenuItem
             // 
             this.salirToolStripMenuItem.Name = "salirToolStripMenuItem";
-            this.salirToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.salirToolStripMenuItem.Size = new System.Drawing.Size(121, 26);
             this.salirToolStripMenuItem.Text = "Salir";
             this.salirToolStripMenuItem.Click += new System.EventHandler(this.salirToolStripMenuItem_Click);
             // 
@@ -68,7 +69,8 @@
             // 
             this.bigOToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.burbujaToolStripMenuItem,
-            this.seleccionToolStripMenuItem});
+            this.seleccionToolStripMenuItem,
+            this.insercionToolStripMenuItem});
             this.bigOToolStripMenuItem.Name = "bigOToolStripMenuItem";
             this.bigOToolStripMenuItem.Size = new System.Drawing.Size(60, 24);
             this.bigOToolStripMenuItem.Text = "Big O";
@@ -86,6 +88,13 @@
             this.seleccionToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.seleccionToolStripMenuItem.Text = "Seleccion";
             this.seleccionToolStripMenuItem.Click += new System.EventHandler(this.seleccionToolStripMenuItem_Click);
+            // 
+            // insercionToolStripMenuItem
+            // 
+            this.insercionToolStripMenuItem.Name = "insercionToolStripMenuItem";
+            this.insercionToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.insercionToolStripMenuItem.Text = "Insercion";
+            this.insercionToolStripMenuItem.Click += new System.EventHandler(this.insercionToolStripMenuItem_Click);
             // 
             // FrmPrincipal
             // 
@@ -111,5 +120,6 @@
         private System.Windows.Forms.ToolStripMenuItem bigOToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem burbujaToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem seleccionToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem insercionToolStripMenuItem;
     }
 }

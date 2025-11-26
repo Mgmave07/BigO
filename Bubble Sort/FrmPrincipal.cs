@@ -32,5 +32,10 @@ namespace Bubble_Sort
         {
             new FrmSelection().ShowDialog();
         }
+
+        private void insercionToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new FrmInsercion().ShowDialog();
+        }
     }
 }
