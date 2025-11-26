@@ -35,6 +35,7 @@
             this.burbujaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.seleccionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.insercionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.mergeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -70,7 +71,8 @@
             this.bigOToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.burbujaToolStripMenuItem,
             this.seleccionToolStripMenuItem,
-            this.insercionToolStripMenuItem});
+            this.insercionToolStripMenuItem,
+            this.mergeToolStripMenuItem});
             this.bigOToolStripMenuItem.Name = "bigOToolStripMenuItem";
             this.bigOToolStripMenuItem.Size = new System.Drawing.Size(60, 24);
             this.bigOToolStripMenuItem.Text = "Big O";
@@ -95,6 +97,13 @@
             this.insercionToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
             this.insercionToolStripMenuItem.Text = "Insercion";
             this.insercionToolStripMenuItem.Click += new System.EventHandler(this.insercionToolStripMenuItem_Click);
+            // 
+            // mergeToolStripMenuItem
+            // 
+            this.mergeToolStripMenuItem.Name = "mergeToolStripMenuItem";
+            this.mergeToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.mergeToolStripMenuItem.Text = "Merge";
+            this.mergeToolStripMenuItem.Click += new System.EventHandler(this.mergeToolStripMenuItem_Click);
             // 
             // FrmPrincipal
             // 
@@ -121,5 +130,6 @@
         private System.Windows.Forms.ToolStripMenuItem burbujaToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem seleccionToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem insercionToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem mergeToolStripMenuItem;
     }
 }

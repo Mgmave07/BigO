@@ -37,5 +37,10 @@ namespace Bubble_Sort
         {
             new FrmInsercion().ShowDialog();
         }
+
+        private void mergeToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new FrmFusion().ShowDialog();
+        }
     }
 }
